@@ -14,3 +14,9 @@ scene shows Kyiv. The hand-in image is `entry.png` (1024×1024).
 - `main.ts` — the hand-in program that renders the front page
 - `entry.png` — the rendered news image (1024×1024)
 - `LICENSE` — MIT
+
+## Rendering
+
+`main.ts` draws the whole page itself — masthead, story columns, the world
+map and every scene — with no external assets, so re-running it reproduces
+`entry.png` byte for byte.
